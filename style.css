@@ -75,4 +75,13 @@ p {
   color: #0066ff;
   font-size: 17px;
   margin-bottom: 5px;
+}.btn {
+  display: inline-block;
+  background: #0066ff;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  font-weight: bold;
 }
